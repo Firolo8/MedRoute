@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+CLAUDE.md
+README-Hackathon.md
+HANDOFF.md
+README_Project.md
